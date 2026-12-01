@@ -1,10 +1,10 @@
 {
-    "version": "2026.11",
+    "version": "2026.12",
     "description": "A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live.",
     "homepage": "https://yihui.org/tinytex/",
     "license": "https://tug.org/texlive/LICENSE.TL",
-    "url": "https://github.com/rstudio/tinytex-releases/releases/download/v2026.11/TinyTeX-1-windows-v2026.11.exe#/dl.7z",
-    "hash": "375e8adec0177cd9ec6a1f8c76efe0c22b1a0c260e76a00386bcea52d88e5354",
+    "url": "https://github.com/rstudio/tinytex-releases/releases/download/v2026.12/TinyTeX-1-windows-v2026.12.exe#/dl.7z",
+    "hash": "2fe98de937fbc12b3a39094b19165dfa4f8b03aced4d2152ecc35ccb4a7e4656",
     "extract_dir": "TinyTeX",
     "env_add_path": "bin\\windows",
     "persist": "texmf-config",
