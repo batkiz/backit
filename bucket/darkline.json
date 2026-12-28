@@ -1,27 +1,27 @@
 {
-    "version": "1.7.6",
+    "version": "1.7.7",
     "description": "Native PDF reader and editor with OCR, annotation tools and a command-line interface.",
     "homepage": "https://anoma.ly/darkline/",
     "license": "Apache-2.0 OR MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/anomalyco/darkline/releases/download/v1.7.6/darkline-1.7.6-windows-x64-portable.exe#/Darkline-Portable.exe",
-                "https://github.com/anomalyco/darkline/releases/download/v1.7.6/darkline-1.7.6-windows-x64.exe#/darkline.exe"
+                "https://github.com/anomalyco/darkline/releases/download/v1.7.7/darkline-1.7.7-windows-x64-portable.exe#/Darkline-Portable.exe",
+                "https://github.com/anomalyco/darkline/releases/download/v1.7.7/darkline-1.7.7-windows-x64.exe#/darkline.exe"
             ],
             "hash": [
-                "4edd05496119c8cd160af7955caf4178bccc804adad83668f1f8c6093a8fb99b",
-                "343bb58a33be6209ff317eb8b466d28ded69ff567a189b051e8666c0f71e228a"
+                "25010c0dce7671468ffbcb7d8739d5344632a729b6c0081775187e6aa7aa0652",
+                "caac92fc728b2b02264b5b7aa5867695394218e384b87295605e73dc8c907cdb"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/anomalyco/darkline/releases/download/v1.7.6/darkline-1.7.6-windows-arm64-portable.exe#/Darkline-Portable.exe",
-                "https://github.com/anomalyco/darkline/releases/download/v1.7.6/darkline-1.7.6-windows-arm64.exe#/darkline.exe"
+                "https://github.com/anomalyco/darkline/releases/download/v1.7.7/darkline-1.7.7-windows-arm64-portable.exe#/Darkline-Portable.exe",
+                "https://github.com/anomalyco/darkline/releases/download/v1.7.7/darkline-1.7.7-windows-arm64.exe#/darkline.exe"
             ],
             "hash": [
-                "93f746a428e3905be53ee8f59f77a1f381e791ceb6d6b8080e0a6ce2bf5ef507",
-                "41819bf8d29707742ebca88a3818f323a83bc1e90368c6d91e94d0d12d507ed2"
+                "2780960e7fac65f0a6acc73bc09677f863dd7922d766d6d4b27270835dae1005",
+                "8021defe752270e2ce35d74e8b7775179991051422d068d8dd0970f410a02f8d"
             ]
         }
     },
